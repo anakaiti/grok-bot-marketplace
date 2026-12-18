@@ -1,6 +1,6 @@
 # Grok Bot Marketplace archive
 
-Public recipes archived from the [Grok Bot marketplace](https://x.ai/bot/marketplace).
+Public recipes archived from the [Grok Bot marketplace](https://grok.com/marketplace).
 
 ## Layout
 
@@ -11,6 +11,8 @@ Public recipes archived from the [Grok Bot marketplace](https://x.ai/bot/marketp
   - `routines/<name>.md` — verbatim routine markdown *(omitted if none)*
 
 ## Update
+
+Synced daily by [`.github/workflows/sync.yml`](.github/workflows/sync.yml) (or manually via `workflow_dispatch`). To run locally:
 
 ```bash
 python3 sync.py [--output DIR]

@@ -1,0 +1,88 @@
+name: Sync marketplace
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-marketplace
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sync recipes
+        id: sync
+        run: |
+          set +e
+          python3 sync.py
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push changes
+        run: |
+          git add -A bots catalog.json
+          if git diff --cached --quiet; then
+            echo "No archive changes."
+            exit 0
+          fi
+
+          message="$(python3 - <<'PY'
+          import subprocess
+
+          added, updated = set(), set()
+          out = subprocess.check_output(
+              ["git", "diff", "--cached", "--name-status", "--no-renames", "--", "bots"],
+              text=True,
+          )
+          for line in out.splitlines():
+              parts = line.split("\t")
+              if len(parts) < 2:
+                  continue
+              status, path = parts[0], parts[1]
+              segs = path.split("/")
+              if len(segs) < 3 or segs[0] != "bots":
+                  continue
+              slug = segs[1]
+              if status == "A" and segs[2] == "recipe.json":
+                  added.add(slug)
+              else:
+                  updated.add(slug)
+          updated -= added
+
+          summary = []
+          if added:
+              summary.append(f"+{len(added)}")
+          if updated:
+              summary.append(f"~{len(updated)}")
+          unit = "bot" if len(added) + len(updated) == 1 else "bots"
+          title = f"Sync marketplace ({', '.join(summary)} {unit})" if summary else "Sync marketplace"
+
+          lines = [title]
+          if added or updated:
+              lines.append("")
+              if added:
+                  lines.append("Added: " + ", ".join(sorted(added)))
+              if updated:
+                  lines.append("Updated: " + ", ".join(sorted(updated)))
+          print("\n".join(lines))
+          PY
+          )"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "$message"
+          git push origin HEAD:main
+
+      - name: Check sync exit status
+        if: steps.sync.outputs.exit_code != '0'
+        env:
+          EXIT_CODE: ${{ steps.sync.outputs.exit_code }}
+        run: exit "$EXIT_CODE"

@@ -15,11 +15,14 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-PAGE = "https://x.ai/bot/marketplace"
-ENDPOINT = "https://api2.cursor.sh/aiserver.v1.GrokBotService/GetPublicGrokBotMarketplaceListing"
+PAGE = "https://grok.com/marketplace"
+LIST_ENDPOINT = "https://api2.cursor.sh/aiserver.v1.GrokBotService/ListPublicGrokBotMarketplaceListings"
+GET_ENDPOINT = "https://api2.cursor.sh/aiserver.v1.GrokBotService/GetPublicGrokBotMarketplaceListing"
 ROOT = Path(__file__).resolve().parent
 TIMEOUT_SECONDS = 35
 MAX_ATTEMPTS = 4
+MAX_PAGES = 100
+SLUG_RE = re.compile(r"^[a-zA-Z0-9_-]+$")
 
 
 class HttpsOnlyRedirectHandler(HTTPRedirectHandler):
@@ -66,8 +69,34 @@ def fetch(url, payload=None):
     raise RuntimeError(f"{host}: {last_error}")
 
 
-def discover_slugs(html):
-    return set(re.findall(r"/bot/marketplace/bots/([a-zA-Z0-9_-]+)", html))
+def discover_slugs():
+    slugs = set()
+    token = None
+    seen_tokens = set()
+    for _ in range(MAX_PAGES):
+        payload = {"pageToken": token} if token else {}
+        response = json.loads(fetch(LIST_ENDPOINT, payload))
+        if not isinstance(response, dict):
+            raise RuntimeError("listing endpoint returned non-object response")
+        for key in ("featuredListings", "listings"):
+            items = response.get(key)
+            if items is None:
+                continue
+            if not isinstance(items, list):
+                raise RuntimeError(f"listing endpoint returned invalid {key}")
+            for item in items:
+                slug = item.get("slug") if isinstance(item, dict) else None
+                if isinstance(slug, str) and SLUG_RE.fullmatch(slug):
+                    slugs.add(slug)
+                elif slug is not None:
+                    print(f"Skipping invalid slug: {slug!r}", file=sys.stderr, flush=True)
+        token = response.get("nextPageToken")
+        if not isinstance(token, str) or not token:
+            return slugs
+        if token in seen_tokens:
+            raise RuntimeError("listing pagination repeated a pageToken")
+        seen_tokens.add(token)
+    raise RuntimeError(f"listing pagination exceeded {MAX_PAGES} pages")
 
 
 def slugify(name):
@@ -78,7 +107,7 @@ DATA_JSON_PREFIX = "data:application/json;base64,"
 
 
 def load_recipe(slug):
-    response = json.loads(fetch(ENDPOINT, {"slug": slug}))
+    response = json.loads(fetch(GET_ENDPOINT, {"slug": slug}))
     template_url = response.get("templateGetUrl") if isinstance(response, dict) else None
     if not isinstance(template_url, str):
         raise ValueError("listing response is missing templateGetUrl")
@@ -214,9 +243,9 @@ def update_catalog(root, slugs):
 
 
 def sync(root):
-    slugs = discover_slugs(fetch(PAGE).decode("utf-8", errors="replace"))
+    slugs = discover_slugs()
     if not slugs:
-        raise RuntimeError("No marketplace bot links found. Existing archive kept.")
+        raise RuntimeError("No marketplace bots found. Existing archive kept.")
 
     failures = []
     with ThreadPoolExecutor(max_workers=6) as pool:
