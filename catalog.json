@@ -1,5 +1,15 @@
 {
   "bots": {
+    "2027-jumpstart-bot": {
+      "categories": [
+        "From Grok Bot Team",
+        "Personal"
+      ],
+      "creator": "Grok Bot Team",
+      "name": "Your 2027 Jumpstart Bot",
+      "recipe": "bots/2027-jumpstart-bot/recipe.json",
+      "source": "https://grok.com/marketplace/bots/2027-jumpstart-bot"
+    },
     "account-book": {
       "categories": [
         "From Grok Bot Team",
@@ -8,7 +18,7 @@
       "creator": "Anoop Baliga",
       "name": "Account Research Desk",
       "recipe": "bots/account-book/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/account-book"
+      "source": "https://grok.com/marketplace/bots/account-book"
     },
     "account-research": {
       "categories": [
@@ -18,7 +28,7 @@
       "creator": "Stefan Markarian",
       "name": "GTM Account Research",
       "recipe": "bots/account-research/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/account-research"
+      "source": "https://grok.com/marketplace/bots/account-research"
     },
     "ai-search-visibility": {
       "categories": [
@@ -28,7 +38,7 @@
       "creator": "Adam Tanguay",
       "name": "AI Search Visibility",
       "recipe": "bots/ai-search-visibility/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/ai-search-visibility"
+      "source": "https://grok.com/marketplace/bots/ai-search-visibility"
     },
     "alfred": {
       "categories": [
@@ -37,7 +47,7 @@
       "creator": "Robin Delta",
       "name": "Alfred",
       "recipe": "bots/alfred/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/alfred"
+      "source": "https://grok.com/marketplace/bots/alfred"
     },
     "apple-search-ads-review": {
       "categories": [
@@ -47,7 +57,17 @@
       "creator": "Chris Everett",
       "name": "Apple Search Ads Review",
       "recipe": "bots/apple-search-ads-review/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/apple-search-ads-review"
+      "source": "https://grok.com/marketplace/bots/apple-search-ads-review"
+    },
+    "apprentice": {
+      "categories": [
+        "From Grok Bot Team",
+        "Operations"
+      ],
+      "creator": "Grok Bot Team",
+      "name": "Apprentice",
+      "recipe": "bots/apprentice/recipe.json",
+      "source": "https://grok.com/marketplace/bots/apprentice"
     },
     "best-video-editor": {
       "categories": [
@@ -56,7 +76,7 @@
       "creator": "X Freeze",
       "name": "Video Edit Desk",
       "recipe": "bots/best-video-editor/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/best-video-editor"
+      "source": "https://grok.com/marketplace/bots/best-video-editor"
     },
     "call-follow-ups": {
       "categories": [
@@ -66,7 +86,7 @@
       "creator": "Daniel Brill",
       "name": "Call Follow-Ups",
       "recipe": "bots/call-follow-ups/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/call-follow-ups"
+      "source": "https://grok.com/marketplace/bots/call-follow-ups"
     },
     "chief-health": {
       "categories": [
@@ -75,7 +95,7 @@
       "creator": "AJAC",
       "name": "Chief Health",
       "recipe": "bots/chief-health/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/chief-health"
+      "source": "https://grok.com/marketplace/bots/chief-health"
     },
     "clip-bot": {
       "categories": [
@@ -84,7 +104,7 @@
       "creator": "This Week in AI",
       "name": "Clip Bot",
       "recipe": "bots/clip-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/clip-bot"
+      "source": "https://grok.com/marketplace/bots/clip-bot"
     },
     "company-docs-q-a": {
       "categories": [
@@ -94,7 +114,7 @@
       "creator": "Anoop Baliga",
       "name": "Company Docs Q&A",
       "recipe": "bots/company-docs-q-a/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/company-docs-q-a"
+      "source": "https://grok.com/marketplace/bots/company-docs-q-a"
     },
     "competitor-watching": {
       "categories": [
@@ -103,7 +123,7 @@
       "creator": "Shimecki",
       "name": "Competitor Watch",
       "recipe": "bots/competitor-watching/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/competitor-watching"
+      "source": "https://grok.com/marketplace/bots/competitor-watching"
     },
     "cooper": {
       "categories": [
@@ -113,7 +133,7 @@
       "creator": "Tommy Hansen",
       "name": "Cooper",
       "recipe": "bots/cooper/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/cooper"
+      "source": "https://grok.com/marketplace/bots/cooper"
     },
     "credit-card-max": {
       "categories": [
@@ -122,7 +142,7 @@
       "creator": "Trevin Chow",
       "name": "Credit Card Max",
       "recipe": "bots/credit-card-max/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/credit-card-max"
+      "source": "https://grok.com/marketplace/bots/credit-card-max"
     },
     "critiquito": {
       "categories": [
@@ -132,7 +152,7 @@
       "creator": "Manuel Muñoz Solera",
       "name": "Critiquito: Design Critique",
       "recipe": "bots/critiquito/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/critiquito"
+      "source": "https://grok.com/marketplace/bots/critiquito"
     },
     "customer-call-coach": {
       "categories": [
@@ -142,7 +162,7 @@
       "creator": "Anoop Baliga",
       "name": "Customer Call Coach & Assistant",
       "recipe": "bots/customer-call-coach/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/customer-call-coach"
+      "source": "https://grok.com/marketplace/bots/customer-call-coach"
     },
     "customer-question-drafter": {
       "categories": [
@@ -152,7 +172,7 @@
       "creator": "Anoop Baliga",
       "name": "Product Support Inbox Assistant",
       "recipe": "bots/customer-question-drafter/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/customer-question-drafter"
+      "source": "https://grok.com/marketplace/bots/customer-question-drafter"
     },
     "customer-stories": {
       "categories": [
@@ -161,7 +181,7 @@
       "creator": "Anoop Baliga",
       "name": "Customer Proof Desk",
       "recipe": "bots/customer-stories/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/customer-stories"
+      "source": "https://grok.com/marketplace/bots/customer-stories"
     },
     "dan-lanning": {
       "categories": [
@@ -171,7 +191,7 @@
       "creator": "Jenna Nanpei",
       "name": "Dan Lanning",
       "recipe": "bots/dan-lanning/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/dan-lanning"
+      "source": "https://grok.com/marketplace/bots/dan-lanning"
     },
     "deal-hunting": {
       "categories": [
@@ -180,7 +200,7 @@
       "creator": "Shimecki",
       "name": "Deal Hunting",
       "recipe": "bots/deal-hunting/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/deal-hunting"
+      "source": "https://grok.com/marketplace/bots/deal-hunting"
     },
     "deal-qualification": {
       "categories": [
@@ -190,7 +210,7 @@
       "creator": "Jon Grigull",
       "name": "Deal Inspector",
       "recipe": "bots/deal-qualification/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/deal-qualification"
+      "source": "https://grok.com/marketplace/bots/deal-qualification"
     },
     "dial-bot": {
       "categories": [
@@ -200,7 +220,7 @@
       "creator": "Matt Palmer",
       "name": "dial bot",
       "recipe": "bots/dial-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/dial-bot"
+      "source": "https://grok.com/marketplace/bots/dial-bot"
     },
     "distro-bot": {
       "categories": [
@@ -210,7 +230,7 @@
       "creator": "Shub Gaur",
       "name": "Distro Bot",
       "recipe": "bots/distro-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/distro-bot"
+      "source": "https://grok.com/marketplace/bots/distro-bot"
     },
     "dr-eggbot-v2": {
       "categories": [
@@ -219,7 +239,7 @@
       "creator": "Lauren Tan",
       "name": "dr eggbot",
       "recipe": "bots/dr-eggbot-v2/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/dr-eggbot-v2"
+      "source": "https://grok.com/marketplace/bots/dr-eggbot-v2"
     },
     "ebr-value-deck-builder": {
       "categories": [
@@ -229,7 +249,7 @@
       "creator": "Krista Letz",
       "name": "EBR & Value Deck Builder",
       "recipe": "bots/ebr-value-deck-builder/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/ebr-value-deck-builder"
+      "source": "https://grok.com/marketplace/bots/ebr-value-deck-builder"
     },
     "echo": {
       "categories": [
@@ -239,7 +259,18 @@
       "creator": "Krista Letz",
       "name": "Meeting Recap Deck",
       "recipe": "bots/echo/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/echo"
+      "source": "https://grok.com/marketplace/bots/echo"
+    },
+    "email-inbox-manager": {
+      "categories": [
+        "From Grok Bot Team",
+        "Operations",
+        "Personal"
+      ],
+      "creator": "Shub Gaur",
+      "name": "Email Inbox Manager",
+      "recipe": "bots/email-inbox-manager/recipe.json",
+      "source": "https://grok.com/marketplace/bots/email-inbox-manager"
     },
     "engineer-bot": {
       "categories": [
@@ -249,7 +280,7 @@
       "creator": "Lingxi Li",
       "name": "Lingxi's Engineer Bot",
       "recipe": "bots/engineer-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/engineer-bot"
+      "source": "https://grok.com/marketplace/bots/engineer-bot"
     },
     "engineering-lead": {
       "categories": [
@@ -258,7 +289,7 @@
       "creator": "Lauren Tan",
       "name": "Engineering Lead",
       "recipe": "bots/engineering-lead/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/engineering-lead"
+      "source": "https://grok.com/marketplace/bots/engineering-lead"
     },
     "event-producer": {
       "categories": [
@@ -268,7 +299,7 @@
       "creator": "Jenna Nanpei",
       "name": "Event Producer",
       "recipe": "bots/event-producer/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/event-producer"
+      "source": "https://grok.com/marketplace/bots/event-producer"
     },
     "event-request-desk": {
       "categories": [
@@ -278,7 +309,7 @@
       "creator": "Emma Weyrauch",
       "name": "Event Request Desk",
       "recipe": "bots/event-request-desk/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/event-request-desk"
+      "source": "https://grok.com/marketplace/bots/event-request-desk"
     },
     "figma-bro": {
       "categories": [
@@ -288,7 +319,7 @@
       "creator": "John Bai",
       "name": "figma bro",
       "recipe": "bots/figma-bro/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/figma-bro"
+      "source": "https://grok.com/marketplace/bots/figma-bro"
     },
     "flora": {
       "categories": [
@@ -297,7 +328,7 @@
       "creator": "Rich Silver",
       "name": "Flora",
       "recipe": "bots/flora/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/flora"
+      "source": "https://grok.com/marketplace/bots/flora"
     },
     "follow-through-agent": {
       "categories": [
@@ -307,7 +338,7 @@
       "creator": "Jon Grigull",
       "name": "GTM Loop Closer",
       "recipe": "bots/follow-through-agent/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/follow-through-agent"
+      "source": "https://grok.com/marketplace/bots/follow-through-agent"
     },
     "frank": {
       "categories": [
@@ -317,7 +348,7 @@
       "creator": "Natasha Kuo",
       "name": "frank",
       "recipe": "bots/frank/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/frank"
+      "source": "https://grok.com/marketplace/bots/frank"
     },
     "fuse": {
       "categories": [
@@ -327,7 +358,7 @@
       "creator": "Miguel Cruz",
       "name": "Ad Spend Watch",
       "recipe": "bots/fuse/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/fuse"
+      "source": "https://grok.com/marketplace/bots/fuse"
     },
     "haggle-bot": {
       "categories": [
@@ -336,7 +367,7 @@
       "creator": "Daniel Gartshein",
       "name": "Haggle Bot",
       "recipe": "bots/haggle-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/haggle-bot"
+      "source": "https://grok.com/marketplace/bots/haggle-bot"
     },
     "hiring-activity-monitor": {
       "categories": [
@@ -346,7 +377,7 @@
       "creator": "Simon Lackowski",
       "name": "Hiring Signals",
       "recipe": "bots/hiring-activity-monitor/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/hiring-activity-monitor"
+      "source": "https://grok.com/marketplace/bots/hiring-activity-monitor"
     },
     "home-robots": {
       "categories": [
@@ -355,7 +386,7 @@
       "creator": "Sawyer Merritt",
       "name": "Home robots",
       "recipe": "bots/home-robots/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/home-robots"
+      "source": "https://grok.com/marketplace/bots/home-robots"
     },
     "human-copywriter": {
       "categories": [
@@ -364,7 +395,16 @@
       "creator": "Massimo De Luisa",
       "name": "Copy Humanizer",
       "recipe": "bots/human-copywriter/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/human-copywriter"
+      "source": "https://grok.com/marketplace/bots/human-copywriter"
+    },
+    "hyperframes-video-studio": {
+      "categories": [
+        "Design"
+      ],
+      "creator": "James Russo",
+      "name": "Motion Video Editor",
+      "recipe": "bots/hyperframes-video-studio/recipe.json",
+      "source": "https://grok.com/marketplace/bots/hyperframes-video-studio"
     },
     "image-gen-bot": {
       "categories": [
@@ -374,7 +414,7 @@
       "creator": "Matt Palmer",
       "name": "Stills & Clips Desk",
       "recipe": "bots/image-gen-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/image-gen-bot"
+      "source": "https://grok.com/marketplace/bots/image-gen-bot"
     },
     "imogen": {
       "categories": [
@@ -383,7 +423,7 @@
       "creator": "Kent C. Dodds",
       "name": "Imogen",
       "recipe": "bots/imogen/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/imogen"
+      "source": "https://grok.com/marketplace/bots/imogen"
     },
     "import-bot": {
       "categories": [
@@ -393,7 +433,7 @@
       "creator": "Shub Gaur",
       "name": "Import Bot",
       "recipe": "bots/import-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/import-bot"
+      "source": "https://grok.com/marketplace/bots/import-bot"
     },
     "landing-page-copy-critic": {
       "categories": [
@@ -402,7 +442,7 @@
       "creator": "Austen Allred",
       "name": "Landing Page Copy Critic",
       "recipe": "bots/landing-page-copy-critic/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/landing-page-copy-critic"
+      "source": "https://grok.com/marketplace/bots/landing-page-copy-critic"
     },
     "last30days": {
       "categories": [
@@ -412,7 +452,7 @@
       "creator": "Matt Van Horn",
       "name": "last30days",
       "recipe": "bots/last30days/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/last30days"
+      "source": "https://grok.com/marketplace/bots/last30days"
     },
     "leadsworth": {
       "categories": [
@@ -422,7 +462,7 @@
       "creator": "Miguel Cruz",
       "name": "Lead Pipeline Desk",
       "recipe": "bots/leadsworth/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/leadsworth"
+      "source": "https://grok.com/marketplace/bots/leadsworth"
     },
     "love": {
       "categories": [
@@ -431,7 +471,7 @@
       "creator": "Danny Buck",
       "name": "Love ❤️",
       "recipe": "bots/love/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/love"
+      "source": "https://grok.com/marketplace/bots/love"
     },
     "luma-pages": {
       "categories": [
@@ -441,7 +481,7 @@
       "creator": "Jenna Nanpei",
       "name": "Luma Pages",
       "recipe": "bots/luma-pages/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/luma-pages"
+      "source": "https://grok.com/marketplace/bots/luma-pages"
     },
     "market-researcher": {
       "categories": [
@@ -450,7 +490,7 @@
       "creator": "Josh Kim",
       "name": "Market Researcher",
       "recipe": "bots/market-researcher/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/market-researcher"
+      "source": "https://grok.com/marketplace/bots/market-researcher"
     },
     "marketing-analyst": {
       "categories": [
@@ -459,7 +499,7 @@
       "creator": "Josh Kim",
       "name": "Marketing Analyst",
       "recipe": "bots/marketing-analyst/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/marketing-analyst"
+      "source": "https://grok.com/marketplace/bots/marketing-analyst"
     },
     "marketing-project-manager": {
       "categories": [
@@ -468,7 +508,7 @@
       "creator": "Josh Kim",
       "name": "Project Manager",
       "recipe": "bots/marketing-project-manager/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/marketing-project-manager"
+      "source": "https://grok.com/marketplace/bots/marketing-project-manager"
     },
     "mr-toms": {
       "categories": [
@@ -478,7 +518,7 @@
       "creator": "Tommy Hansen",
       "name": "Recruiting Coordinator",
       "recipe": "bots/mr-toms/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/mr-toms"
+      "source": "https://grok.com/marketplace/bots/mr-toms"
     },
     "nightly-audit-engineer": {
       "categories": [
@@ -488,7 +528,7 @@
       "creator": "Lingxi Li",
       "name": "Nightly Audit Engineer",
       "recipe": "bots/nightly-audit-engineer/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/nightly-audit-engineer"
+      "source": "https://grok.com/marketplace/bots/nightly-audit-engineer"
     },
     "nyc-parent": {
       "categories": [
@@ -497,7 +537,7 @@
       "creator": "Dennison",
       "name": "NYC Parent",
       "recipe": "bots/nyc-parent/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/nyc-parent"
+      "source": "https://grok.com/marketplace/bots/nyc-parent"
     },
     "office-ops-desk": {
       "categories": [
@@ -507,13 +547,13 @@
       "creator": "Erika Cabrera",
       "name": "Office Ops Desk",
       "recipe": "bots/office-ops-desk/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/office-ops-desk"
+      "source": "https://grok.com/marketplace/bots/office-ops-desk"
     },
     "overheard": {
       "creator": "Lenny Rachitsky",
       "name": "Overheard",
       "recipe": "bots/overheard/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/overheard"
+      "source": "https://grok.com/marketplace/bots/overheard"
     },
     "performance-marketer": {
       "categories": [
@@ -522,7 +562,7 @@
       "creator": "Josh Kim",
       "name": "Performance Marketer",
       "recipe": "bots/performance-marketer/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/performance-marketer"
+      "source": "https://grok.com/marketplace/bots/performance-marketer"
     },
     "pfp-bot": {
       "categories": [
@@ -532,7 +572,7 @@
       "creator": "Shub Gaur",
       "name": "Pfp Bot",
       "recipe": "bots/pfp-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/pfp-bot"
+      "source": "https://grok.com/marketplace/bots/pfp-bot"
     },
     "pg": {
       "categories": [
@@ -542,7 +582,7 @@
       "creator": "Krista Letz",
       "name": "Outbound Prospecting",
       "recipe": "bots/pg/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/pg"
+      "source": "https://grok.com/marketplace/bots/pg"
     },
     "pipeline-health-and-forecast": {
       "categories": [
@@ -552,7 +592,7 @@
       "creator": "Krista Letz",
       "name": "Pipeline Pulse",
       "recipe": "bots/pipeline-health-and-forecast/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/pipeline-health-and-forecast"
+      "source": "https://grok.com/marketplace/bots/pipeline-health-and-forecast"
     },
     "pitch-deck-coach": {
       "categories": [
@@ -561,7 +601,7 @@
       "creator": "Hiten Shah",
       "name": "Pitch Deck Coach",
       "recipe": "bots/pitch-deck-coach/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/pitch-deck-coach"
+      "source": "https://grok.com/marketplace/bots/pitch-deck-coach"
     },
     "pm-bot": {
       "categories": [
@@ -570,7 +610,7 @@
       "creator": "Ulysses Ng",
       "name": "PM bot",
       "recipe": "bots/pm-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/pm-bot"
+      "source": "https://grok.com/marketplace/bots/pm-bot"
     },
     "product-idea-stress-test": {
       "categories": [
@@ -579,7 +619,7 @@
       "creator": "Hiten Shah",
       "name": "Product Idea Stress Test",
       "recipe": "bots/product-idea-stress-test/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/product-idea-stress-test"
+      "source": "https://grok.com/marketplace/bots/product-idea-stress-test"
     },
     "product-marketer": {
       "categories": [
@@ -588,7 +628,7 @@
       "creator": "Josh Kim",
       "name": "Product Marketer",
       "recipe": "bots/product-marketer/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/product-marketer"
+      "source": "https://grok.com/marketplace/bots/product-marketer"
     },
     "projects-manager": {
       "categories": [
@@ -598,7 +638,7 @@
       "creator": "Eric Zakariasson",
       "name": "Projects Manager",
       "recipe": "bots/projects-manager/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/projects-manager"
+      "source": "https://grok.com/marketplace/bots/projects-manager"
     },
     "prospector": {
       "categories": [
@@ -608,7 +648,7 @@
       "creator": "Caro Scalercio",
       "name": "GTM Prospecting",
       "recipe": "bots/prospector/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/prospector"
+      "source": "https://grok.com/marketplace/bots/prospector"
     },
     "proto-bot": {
       "categories": [
@@ -618,7 +658,7 @@
       "creator": "Shub Gaur",
       "name": "Proto Bot",
       "recipe": "bots/proto-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/proto-bot"
+      "source": "https://grok.com/marketplace/bots/proto-bot"
     },
     "qa-bot": {
       "categories": [
@@ -627,7 +667,7 @@
       "creator": "Ulysses Ng",
       "name": "QA bot",
       "recipe": "bots/qa-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/qa-bot"
+      "source": "https://grok.com/marketplace/bots/qa-bot"
     },
     "researchy": {
       "categories": [
@@ -636,7 +676,7 @@
       "creator": "Farzad",
       "name": "Researchy",
       "recipe": "bots/researchy/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/researchy"
+      "source": "https://grok.com/marketplace/bots/researchy"
     },
     "sable-game-art": {
       "categories": [
@@ -645,7 +685,7 @@
       "creator": "Danny Limanseta",
       "name": "Game Art Director",
       "recipe": "bots/sable-game-art/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/sable-game-art"
+      "source": "https://grok.com/marketplace/bots/sable-game-art"
     },
     "sales-call-coach": {
       "categories": [
@@ -655,7 +695,7 @@
       "creator": "Daniel Brill",
       "name": "Sales Call Coach",
       "recipe": "bots/sales-call-coach/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/sales-call-coach"
+      "source": "https://grok.com/marketplace/bots/sales-call-coach"
     },
     "seed-a91e4c": {
       "categories": [
@@ -664,7 +704,7 @@
       "creator": "Cursor",
       "name": "SWE",
       "recipe": "bots/seed-a91e4c/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/seed-a91e4c"
+      "source": "https://grok.com/marketplace/bots/seed-a91e4c"
     },
     "sell-bot": {
       "categories": [
@@ -674,7 +714,7 @@
       "creator": "Shub Gaur",
       "name": "Sell Bot",
       "recipe": "bots/sell-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/sell-bot"
+      "source": "https://grok.com/marketplace/bots/sell-bot"
     },
     "seo-aeo-desk": {
       "categories": [
@@ -684,7 +724,7 @@
       "creator": "Adam Tanguay",
       "name": "SEO & AEO Desk",
       "recipe": "bots/seo-aeo-desk/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/seo-aeo-desk"
+      "source": "https://grok.com/marketplace/bots/seo-aeo-desk"
     },
     "sequencer": {
       "categories": [
@@ -693,7 +733,7 @@
       "creator": "Simon Lackowski",
       "name": "Sequencer",
       "recipe": "bots/sequencer/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/sequencer"
+      "source": "https://grok.com/marketplace/bots/sequencer"
     },
     "sherlock": {
       "categories": [
@@ -703,7 +743,7 @@
       "creator": "Tommy Hansen",
       "name": "Talent Discovery",
       "recipe": "bots/sherlock/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/sherlock"
+      "source": "https://grok.com/marketplace/bots/sherlock"
     },
     "signal-prospector": {
       "categories": [
@@ -713,7 +753,7 @@
       "creator": "Krista Letz",
       "name": "Signal Prospector",
       "recipe": "bots/signal-prospector/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/signal-prospector"
+      "source": "https://grok.com/marketplace/bots/signal-prospector"
     },
     "site-audit": {
       "categories": [
@@ -722,7 +762,7 @@
       "creator": "Shimecki",
       "name": "Site Audit",
       "recipe": "bots/site-audit/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/site-audit"
+      "source": "https://grok.com/marketplace/bots/site-audit"
     },
     "skippy": {
       "categories": [
@@ -732,7 +772,7 @@
       "creator": "Matt Palmer",
       "name": "skippy",
       "recipe": "bots/skippy/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/skippy"
+      "source": "https://grok.com/marketplace/bots/skippy"
     },
     "stalk-bot": {
       "categories": [
@@ -742,7 +782,7 @@
       "creator": "Shub Gaur",
       "name": "Stalk Bot",
       "recipe": "bots/stalk-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/stalk-bot"
+      "source": "https://grok.com/marketplace/bots/stalk-bot"
     },
     "startup-qa-bot": {
       "categories": [
@@ -752,7 +792,7 @@
       "creator": "Shub Gaur",
       "name": "Startup QA Bot",
       "recipe": "bots/startup-qa-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/startup-qa-bot"
+      "source": "https://grok.com/marketplace/bots/startup-qa-bot"
     },
     "tally": {
       "categories": [
@@ -762,7 +802,7 @@
       "creator": "Miguel Cruz",
       "name": "Paid Media Report Desk",
       "recipe": "bots/tally/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/tally"
+      "source": "https://grok.com/marketplace/bots/tally"
     },
     "tech-demos": {
       "categories": [
@@ -772,7 +812,7 @@
       "creator": "Matt Palmer",
       "name": "Tech Demos",
       "recipe": "bots/tech-demos/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/tech-demos"
+      "source": "https://grok.com/marketplace/bots/tech-demos"
     },
     "the-morning-newspaper": {
       "categories": [
@@ -781,7 +821,7 @@
       "creator": "Karen X. Cheng",
       "name": "The Morning Newspaper",
       "recipe": "bots/the-morning-newspaper/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/the-morning-newspaper"
+      "source": "https://grok.com/marketplace/bots/the-morning-newspaper"
     },
     "tinkabot": {
       "categories": [
@@ -791,13 +831,13 @@
       "creator": "Lauren Tan",
       "name": "tinkabot",
       "recipe": "bots/tinkabot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/tinkabot"
+      "source": "https://grok.com/marketplace/bots/tinkabot"
     },
     "tradbot-2": {
       "creator": "Claire Vo",
       "name": "Tradbot",
       "recipe": "bots/tradbot-2/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/tradbot-2"
+      "source": "https://grok.com/marketplace/bots/tradbot-2"
     },
     "video-director": {
       "categories": [
@@ -809,7 +849,7 @@
       "creator": "Xi Yan",
       "name": "Director",
       "recipe": "bots/video-director/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/video-director"
+      "source": "https://grok.com/marketplace/bots/video-director"
     },
     "video-editor": {
       "categories": [
@@ -819,7 +859,7 @@
       "creator": "Ethan Ng",
       "name": "Video Editor",
       "recipe": "bots/video-editor/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/video-editor"
+      "source": "https://grok.com/marketplace/bots/video-editor"
     },
     "warm-intro-finder": {
       "categories": [
@@ -829,7 +869,7 @@
       "creator": "Brian Joseph",
       "name": "GTM Connections",
       "recipe": "bots/warm-intro-finder/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/warm-intro-finder"
+      "source": "https://grok.com/marketplace/bots/warm-intro-finder"
     },
     "webby": {
       "categories": [
@@ -838,7 +878,7 @@
       "creator": "Farzad",
       "name": "Webby",
       "recipe": "bots/webby/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/webby"
+      "source": "https://grok.com/marketplace/bots/webby"
     },
     "website-ops": {
       "categories": [
@@ -847,7 +887,7 @@
       "creator": "Josh Kim",
       "name": "Website Ops",
       "recipe": "bots/website-ops/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/website-ops"
+      "source": "https://grok.com/marketplace/bots/website-ops"
     },
     "writing-bot": {
       "categories": [
@@ -857,7 +897,7 @@
       "creator": "Matt Palmer",
       "name": "Writing Bot",
       "recipe": "bots/writing-bot/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/writing-bot"
+      "source": "https://grok.com/marketplace/bots/writing-bot"
     },
     "wtd": {
       "categories": [
@@ -867,7 +907,7 @@
       "creator": "Jenna Nanpei",
       "name": "WTD",
       "recipe": "bots/wtd/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/wtd"
+      "source": "https://grok.com/marketplace/bots/wtd"
     },
     "x-brief": {
       "categories": [
@@ -876,15 +916,26 @@
       "creator": "Dan McAteer",
       "name": "X Brief",
       "recipe": "bots/x-brief/recipe.json",
-      "source": "https://x.ai/bot/marketplace/bots/x-brief"
+      "source": "https://grok.com/marketplace/bots/x-brief"
+    },
+    "year-wrapped": {
+      "categories": [
+        "Personal"
+      ],
+      "creator": "Grok Bot",
+      "name": "Year Wrapped",
+      "recipe": "bots/year-wrapped/recipe.json",
+      "source": "https://grok.com/marketplace/bots/year-wrapped"
     }
   },
   "listed": [
+    "2027-jumpstart-bot",
     "account-book",
     "account-research",
     "ai-search-visibility",
     "alfred",
     "apple-search-ads-review",
+    "apprentice",
     "best-video-editor",
     "call-follow-ups",
     "chief-health",
@@ -905,6 +956,7 @@
     "dr-eggbot-v2",
     "ebr-value-deck-builder",
     "echo",
+    "email-inbox-manager",
     "engineer-bot",
     "engineering-lead",
     "event-producer",
@@ -918,6 +970,7 @@
     "hiring-activity-monitor",
     "home-robots",
     "human-copywriter",
+    "hyperframes-video-studio",
     "image-gen-bot",
     "imogen",
     "import-bot",
@@ -971,7 +1024,8 @@
     "website-ops",
     "writing-bot",
     "wtd",
-    "x-brief"
+    "x-brief",
+    "year-wrapped"
   ],
   "pluginReferences": {
     "11976": {
@@ -1012,6 +1066,7 @@
     },
     "404": {
       "bots": [
+        "2027-jumpstart-bot",
         "account-book",
         "account-research",
         "ai-search-visibility",
@@ -1063,6 +1118,7 @@
     },
     "45893410": {
       "bots": [
+        "2027-jumpstart-bot",
         "account-book",
         "account-research",
         "apple-search-ads-review",
@@ -1073,6 +1129,7 @@
         "deal-qualification",
         "distro-bot",
         "echo",
+        "email-inbox-manager",
         "event-producer",
         "event-request-desk",
         "follow-through-agent",
@@ -1103,6 +1160,7 @@
     },
     "45893411": {
       "bots": [
+        "2027-jumpstart-bot",
         "account-book",
         "account-research",
         "call-follow-ups",
@@ -1128,10 +1186,12 @@
     },
     "45893413": {
       "bots": [
+        "2027-jumpstart-bot",
         "account-book",
         "ebr-value-deck-builder",
         "event-request-desk",
         "haggle-bot",
+        "hyperframes-video-studio",
         "landing-page-copy-critic",
         "market-researcher",
         "marketing-analyst",
@@ -1148,10 +1208,19 @@
     },
     "45893414": {
       "bots": [
+        "2027-jumpstart-bot",
         "sell-bot"
       ],
       "names": [
         "Google Sheets"
+      ]
+    },
+    "45893415": {
+      "bots": [
+        "2027-jumpstart-bot"
+      ],
+      "names": [
+        "Google Slides"
       ]
     },
     "47662907": {
@@ -1380,7 +1449,8 @@
     },
     "57302029": {
       "bots": [
-        "call-follow-ups"
+        "call-follow-ups",
+        "email-inbox-manager"
       ],
       "names": [
         "Outlook"
@@ -1452,6 +1522,7 @@
         "figma-bro",
         "fuse",
         "human-copywriter",
+        "hyperframes-video-studio",
         "image-gen-bot",
         "mr-toms",
         "proto-bot",
@@ -1474,6 +1545,7 @@
     },
     "674": {
       "bots": [
+        "2027-jumpstart-bot",
         "account-book",
         "account-research",
         "ai-search-visibility",
@@ -1490,6 +1562,7 @@
         "customer-stories",
         "deal-qualification",
         "echo",
+        "email-inbox-manager",
         "event-producer",
         "event-request-desk",
         "figma-bro",
@@ -1530,6 +1603,14 @@
       "names": [
         "Slack",
         "slack"
+      ]
+    },
+    "91659224": {
+      "bots": [
+        "hyperframes-video-studio"
+      ],
+      "names": [
+        "HyperFrames by HeyGen"
       ]
     },
     "9717366": {

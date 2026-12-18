@@ -1,0 +1,40 @@
+{
+  "gettingStarted": {
+    "skill": "year-wrapped-bot"
+  },
+  "listing": {
+    "categories": [
+      "Personal"
+    ],
+    "category": "Personal",
+    "createdAtMs": "1796947200000",
+    "creator": {
+      "name": "Grok Bot",
+      "profilePhotoUrl": "https://cursor.com/assets/sand-onboarding/grok-bot-icon.png"
+    },
+    "defaultAvatar": {
+      "color": "violet",
+      "shape": "star"
+    },
+    "description": "Builds your year in review: a private deck of what you did this year, made from the apps you connect.",
+    "name": "Year Wrapped",
+    "shareId": "s0769e6632958b8d30acc",
+    "slug": "year-wrapped",
+    "updatedAtMs": "1796947200000"
+  },
+  "memory": [],
+  "plugins": [],
+  "profile": {
+    "description": "Builds your year in review: a private deck of what you did this year, made from the apps you connect.",
+    "name": "Year Wrapped",
+    "title": "Year Wrapped"
+  },
+  "routines": [],
+  "skills": [
+    {
+      "contentFile": "skills/year-wrapped-bot.md",
+      "description": "Read on your first turn, and whenever you are asked what you do or for anything other than building a year in review, including a question about one.",
+      "name": "year-wrapped-bot"
+    }
+  ]
+}
